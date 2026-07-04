@@ -1,0 +1,48 @@
+export const products = [
+  {
+    id: 1003,
+    title: "Collection of Minerals",
+    region: "hibiny",
+    category: "Minerals",
+    image: "/products/collections/1003-1.jpg",
+    priceRetail: 39,
+    priceWholesale: 23,
+    featured: true,
+    isNew: true,
+  },
+
+  {
+    id: 1005,
+    title: "Raw Minerals",
+    region: "hibiny",
+    category: "Minerals",
+    image: "/products/collections/1005-1.jpg",
+    priceRetail: 39,
+    priceWholesale: 23,
+    featured: true,
+    isNew: false,
+  },
+
+  {
+    id: 1010,
+    title: "Premium Collection",
+    region: "hibiny",
+    category: "Gift",
+    image: "/products/collections/1010-1.jpg",
+    priceRetail: 39,
+    priceWholesale: 23,
+    featured: true,
+    isNew: true,
+  },
+  {
+  id: 1017,
+  title: "Chest with Minerals",
+  region: "hibiny",
+  category: "gift",
+  image: "/products/collections/1017-1.jpg",
+  priceRetail: 59,
+  priceWholesale: 35,
+  featured: true,
+  isNew: true,
+},
+];
