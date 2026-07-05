@@ -28,7 +28,7 @@ export default function PopularProducts() {
           <div className="overflow-hidden">
 
             <img
-              src="/products/collections/1003-1.jpeg"
+              src="/products/collections/1003-1.jpg"
               alt="Collection of Minerals"
               className="h-72 w-full object-cover transition duration-700 group-hover:scale-110"
             />
@@ -68,7 +68,7 @@ export default function PopularProducts() {
           <div className="overflow-hidden">
 
             <img
-              src="/products/collections/1005-1.jpeg"
+              src="/products/collections/1005-1.jpg"
               alt="Raw Minerals"
               className="h-72 w-full object-cover transition duration-700 group-hover:scale-110"
             />
@@ -108,7 +108,7 @@ export default function PopularProducts() {
           <div className="overflow-hidden">
 
             <img
-              src="/products/collections/1010-1.jpeg"
+              src="/products/collections/1010-1.jpg"
               alt="Premium Collection"
               className="h-72 w-full object-cover transition duration-700 group-hover:scale-110"
             />
