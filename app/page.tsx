@@ -4,7 +4,7 @@ import Collections from "../components/Collections";
 
 export default function Home() {
   return (
-    <main>
+    <main className="bg-black text-white">
       <Header />
       <Hero />
       <Collections />

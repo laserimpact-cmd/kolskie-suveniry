@@ -7,12 +7,12 @@ export default function Header() {
           <img
             src="/logo.png"
             alt="logo"
-            className="h-14 w-14 rounded-full object-cover drop-shadow-[0_0_18px_rgba(0,220,255,0.35)] transition duration-500 hover:scale-110"
+            className="h-16 w-16 rounded-full object-cover drop-shadow-[0_0_18px_rgba(0,220,255,0.35)] transition duration-500 hover:scale-110"
           />
 
           <div>
-            <h2 className="text-xl font-bold tracking-wider">
-              КОЛЬСКИЕ СУВЕНИРЫ
+  <h2 className="text-2xl font-bold tracking-wider text-white">
+    КОЛЬСКИЕ СУВЕНИРЫ
             </h2>
             <p className="text-xs text-white/50">
               Kola Peninsula • Minerals • Souvenirs
