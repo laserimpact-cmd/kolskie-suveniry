@@ -1,28 +1,38 @@
-import { regions } from "../app/data/regions";
+"use client";
+
+import { useState } from "react";
 
 export default function RegionSelector() {
+  const [region, setRegion] = useState("murmansk");
+
   return (
-    <section className="py-12 px-6">
+    <section
+      style={{
+        padding: "40px",
+        background: "#0b0b0b",
+        color: "white",
+        display: "flex",
+        gap: "20px",
+        alignItems: "center",
+      }}
+    >
+      <h3 style={{ margin: 0 }}>Регион:</h3>
 
-      <h2 className="text-center text-3xl font-bold mb-8">
-        Explore Regions
-      </h2>
-
-      <div className="flex flex-wrap justify-center gap-4">
-
-        {regions.map((region) => (
-
-          <button
-            key={region.id}
-            className="rounded-full border border-white/10 bg-white/5 px-6 py-3 backdrop-blur-md transition hover:bg-white hover:text-black"
-          >
-            {region.emoji} {region.name}
-          </button>
-
-        ))}
-
-      </div>
-
+      <select
+        value={region}
+        onChange={(e) => setRegion(e.target.value)}
+        style={{
+          padding: "10px",
+          borderRadius: "8px",
+          background: "#111",
+          color: "white",
+          border: "1px solid #333",
+        }}
+      >
+        <option value="murmansk">Мурманская область</option>
+        <option value="kola">Кольский полуостров</option>
+        <option value="spb">Санкт-Петербург</option>
+      </select>
     </section>
   );
 }
