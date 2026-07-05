@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function PopularProducts() {
   return (
     <section className="py-24 px-6 md:px-20 bg-black/20">
@@ -23,123 +25,121 @@ export default function PopularProducts() {
       <div className="grid gap-8 md:grid-cols-3">
 
         {/* PRODUCT 1 */}
-        <div className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:shadow-[0_25px_60px_rgba(0,0,0,0.5)]">
+        <Link href="/product/1003-1">
+          <div className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:shadow-[0_25px_60px_rgba(0,0,0,0.5)] cursor-pointer">
 
-          <div className="overflow-hidden">
+            <div className="overflow-hidden">
+              <img
+                src="/products/collections/1003-1.jpg"
+                alt="Collection of Minerals"
+                className="h-72 w-full object-cover transition duration-700 group-hover:scale-110"
+              />
+            </div>
 
-            <img
-              src="/products/collections/1003-1.jpg"
-              alt="Collection of Minerals"
-              className="h-72 w-full object-cover transition duration-700 group-hover:scale-110"
-            />
+            <div className="p-6">
 
-          </div>
+              <h3 className="text-2xl font-semibold">
+                Collection of Minerals
+              </h3>
 
-          <div className="p-6">
+              <p className="mt-2 text-white/60">
+                Authentic minerals from the Kola Peninsula.
+              </p>
 
-            <h3 className="text-2xl font-semibold">
-              Collection of Minerals
-            </h3>
+              <div className="mt-6 flex items-center justify-between">
 
-            <p className="mt-2 text-white/60">
-              Authentic minerals from the Kola Peninsula.
-            </p>
+                <span className="text-xl font-bold">
+                  €24
+                </span>
 
-            <div className="mt-6 flex items-center justify-between">
+                <span className="rounded-full border border-white/20 px-5 py-2 transition hover:bg-white hover:text-black">
+                  View
+                </span>
 
-              <span className="text-xl font-bold">
-                €24
-              </span>
-
-              <button className="rounded-full border border-white/20 px-5 py-2 transition hover:bg-white hover:text-black">
-                View
-              </button>
+              </div>
 
             </div>
 
           </div>
-
-        </div>
+        </Link>
 
         {/* PRODUCT 2 */}
+        <Link href="/product/1005-1">
+          <div className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:shadow-[0_25px_60px_rgba(0,0,0,0.5)] cursor-pointer">
 
-        <div className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:shadow-[0_25px_60px_rgba(0,0,0,0.5)]">
+            <div className="overflow-hidden">
+              <img
+                src="/products/collections/1005-1.jpg"
+                alt="Raw Minerals"
+                className="h-72 w-full object-cover transition duration-700 group-hover:scale-110"
+              />
+            </div>
 
-          <div className="overflow-hidden">
+            <div className="p-6">
 
-            <img
-              src="/products/collections/1005-1.jpg"
-              alt="Raw Minerals"
-              className="h-72 w-full object-cover transition duration-700 group-hover:scale-110"
-            />
+              <h3 className="text-2xl font-semibold">
+                Raw Minerals
+              </h3>
 
-          </div>
+              <p className="mt-2 text-white/60">
+                Natural stones collected in the North.
+              </p>
 
-          <div className="p-6">
+              <div className="mt-6 flex items-center justify-between">
 
-            <h3 className="text-2xl font-semibold">
-              Raw Minerals
-            </h3>
+                <span className="text-xl font-bold">
+                  €39
+                </span>
 
-            <p className="mt-2 text-white/60">
-              Natural stones collected in the North.
-            </p>
+                <span className="rounded-full border border-white/20 px-5 py-2 transition hover:bg-white hover:text-black">
+                  View
+                </span>
 
-            <div className="mt-6 flex items-center justify-between">
-
-              <span className="text-xl font-bold">
-                €39
-              </span>
-
-              <button className="rounded-full border border-white/20 px-5 py-2 transition hover:bg-white hover:text-black">
-                View
-              </button>
+              </div>
 
             </div>
 
           </div>
-
-        </div>
+        </Link>
 
         {/* PRODUCT 3 */}
+        <Link href="/product/1010-1">
+          <div className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:shadow-[0_25px_60px_rgba(0,0,0,0.5)] cursor-pointer">
 
-        <div className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:shadow-[0_25px_60px_rgba(0,0,0,0.5)]">
+            <div className="overflow-hidden">
+              <img
+                src="/products/collections/1010-1.jpg"
+                alt="Premium Collection"
+                className="h-72 w-full object-cover transition duration-700 group-hover:scale-110"
+              />
+            </div>
 
-          <div className="overflow-hidden">
+            <div className="p-6">
 
-            <img
-              src="/products/collections/1010-1.jpg"
-              alt="Premium Collection"
-              className="h-72 w-full object-cover transition duration-700 group-hover:scale-110"
-            />
+              <h3 className="text-2xl font-semibold">
+                Premium Collection
+              </h3>
 
-          </div>
+              <p className="mt-2 text-white/60">
+                Exclusive souvenirs inspired by the Arctic.
+              </p>
 
-          <div className="p-6">
+              <div className="mt-6 flex items-center justify-between">
 
-            <h3 className="text-2xl font-semibold">
-              Premium Collection
-            </h3>
+                <span className="text-xl font-bold">
+                  €59
+                </span>
 
-            <p className="mt-2 text-white/60">
-              Exclusive souvenirs inspired by the Arctic.
-            </p>
+                <span className="rounded-full border border-white/20 px-5 py-2 transition hover:bg-white hover:text-black">
+                  View
+                </span>
 
-            <div className="mt-6 flex items-center justify-between">
-
-              <span className="text-xl font-bold">
-                €59
-              </span>
-
-              <button className="rounded-full border border-white/20 px-5 py-2 transition hover:bg-white hover:text-black">
-                View
-              </button>
+              </div>
 
             </div>
 
           </div>
-
-        </div>
+        </Link>
 
       </div>
 
