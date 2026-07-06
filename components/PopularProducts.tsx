@@ -1,7 +1,16 @@
+"use client";
+
 import Link from "next/link";
 import { products } from "@/lib/products";
+import { useRegion } from "@/app/context/RegionContext";
 
 export default function PopularProducts() {
+  const { region } = useRegion();
+
+  const filteredProducts = Object.entries(products).filter(
+    ([, product]) => product.region === region
+  );
+
   return (
     <section className="py-24 px-6 md:px-20 bg-black/20">
 
@@ -25,8 +34,7 @@ export default function PopularProducts() {
 
       <div className="grid gap-8 md:grid-cols-4">
 
-        {Object.entries(products).map(([id, product]) => (
-
+        {filteredProducts.map(([id, product]) => (
           <Link key={id} href={`/product/${id}`}>
 
             <div className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:shadow-[0_25px_60px_rgba(0,0,0,0.5)] cursor-pointer">
@@ -34,7 +42,7 @@ export default function PopularProducts() {
               <div className="overflow-hidden">
 
                 <img
-                  src={product.image}
+                  src={`/products/${product.category}/${product.region}/${product.folder}/1.jpg`}
                   alt={product.title}
                   className="h-72 w-full object-cover transition duration-700 group-hover:scale-110"
                 />
@@ -68,7 +76,6 @@ export default function PopularProducts() {
             </div>
 
           </Link>
-
         ))}
 
       </div>

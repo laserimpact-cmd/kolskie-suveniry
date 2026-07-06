@@ -1,4 +1,5 @@
 import { products } from "@/lib/products";
+import ProductGallery from "@/components/ProductGallery";
 
 export default async function ProductPage({
   params,
@@ -18,9 +19,14 @@ export default async function ProductPage({
     );
   }
 
+  const images = Array.from(
+    { length: product.imageCount },
+    (_, i) =>
+      `/products/${product.category}/${product.region}/${product.folder}/${i + 1}.jpg`
+  );
+
   return (
     <main className="min-h-screen bg-black text-white px-6 md:px-20 py-16">
-
       <a
         href="/"
         className="text-white/60 hover:text-white transition"
@@ -30,16 +36,12 @@ export default async function ProductPage({
 
       <div className="grid md:grid-cols-2 gap-12 mt-10">
 
-        <div className="rounded-3xl overflow-hidden border border-white/10 bg-white/5">
-          <img
-            src={product.image}
-            alt={product.title}
-            className="w-full h-[500px] object-cover"
-          />
-        </div>
+        <ProductGallery
+          images={images}
+          title={product.title}
+        />
 
         <div>
-
           <h1 className="text-5xl font-bold">
             {product.title}
           </h1>
